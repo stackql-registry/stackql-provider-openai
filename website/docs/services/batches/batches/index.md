@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage openai resources using SQL
+description: "Query, deploy and manage the batches resource in the openai batches service using SQL"
 custom_edit_url: null
 image: /img/stackql-openai-provider-featured-image.png
 ---

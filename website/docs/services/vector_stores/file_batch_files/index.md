@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage openai resources using SQL
+description: "Query, deploy and manage the file_batch_files resource in the openai vector_stores service using SQL"
 custom_edit_url: null
 image: /img/stackql-openai-provider-featured-image.png
 ---
